@@ -9,7 +9,7 @@ from datetime import datetime
 from fastapi_users.db import SQLAlchemyUserDatabase, SQLAlchemyBaseUserTableUUID
 from fastapi import Depends
 #declarative base = knows we are making a data model 
-DATABASE_URL = "sqlite+aiosqlite:///./test.db" #connects a local db file, aiosqllite = async sql lite 
+ #connects a local db file, aiosqllite = async sql lite 
 class Base(DeclarativeBase):
     pass
 #Db info, Id of post, title, 
